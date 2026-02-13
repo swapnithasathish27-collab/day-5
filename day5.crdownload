@@ -1,0 +1,18 @@
+def calc_rectangle(length, width):
+    # Calculate area and perimeter
+    area = length * width
+    perimeter = 2 * (length + width)
+    
+    # Return both values as a tuple
+    return area, perimeter
+
+
+# Take user input
+length = float(input("Enter the length of the rectangle: "))
+width = float(input("Enter the width of the rectangle: "))
+
+# Call the function
+area, perimeter = calc_rectangle(length, width)
+
+# Print the results
+print(f"Area: {area}, Perimeter: {perimeter}")
